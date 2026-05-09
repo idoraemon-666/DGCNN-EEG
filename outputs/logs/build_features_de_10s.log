@@ -1,0 +1,11 @@
+nohup: ignoring input
+Building train features...
+Saved: /home/uu202313427/DGCNN/data/features/train_de_w10p0_s10p0_subject_minmax.npz
+Train X shape: (2400, 30, 5), y shape: (2400,)
+Train label counts: 0=1200, 1=1200
+Train subjects: 60
+
+Building test features...
+Saved: /home/uu202313427/DGCNN/data/features/test_de_w10p0_s10p0_subject_minmax.npz
+Test X shape: (80, 30, 5)
+Test users: 10

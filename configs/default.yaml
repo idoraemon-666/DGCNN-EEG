@@ -1,0 +1,14 @@
+fs: 250
+window_sec: 5
+stride_sec: 5
+norm: subject_minmax
+model:
+  k_adj: 3
+  graph_out: 64
+  dropout: 0.5
+train:
+  epochs: 80
+  batch_size: 64
+  lr: 0.001
+  weight_decay: 0.0001
+  patience: 20

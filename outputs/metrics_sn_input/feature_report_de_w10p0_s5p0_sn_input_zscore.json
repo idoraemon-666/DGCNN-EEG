@@ -1,0 +1,22 @@
+{
+  "feature": "DE",
+  "normalization_experiment": "input_level_stratified_subject_zscore",
+  "note": "Each train subject/test user is normalized separately over its own windows with mean/std shape 1xchannelsxbands.",
+  "fs": 250,
+  "window_sec": 10.0,
+  "stride_sec": 5.0,
+  "train_cache": "/home/uu202313427/DGCNN/data/features_sn_input/train_de_w10p0_s5p0_sn_input_zscore.npz",
+  "test_cache": "/home/uu202313427/DGCNN/data/features_sn_input/test_de_w10p0_s5p0_sn_input_zscore.npz",
+  "train_shape": [
+    4320,
+    30,
+    5
+  ],
+  "test_shape": [
+    80,
+    30,
+    5
+  ],
+  "n_train_subjects": 60,
+  "n_test_users": 10
+}

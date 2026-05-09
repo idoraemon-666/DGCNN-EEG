@@ -1,0 +1,112 @@
+nohup: ignoring input
+Train X=(2400, 30, 5), y=(2400,); Test X=(80, 30, 5); device=cuda
+[final] Epoch 001/80 | loss=0.6852 | train_acc=0.5921
+[final] Epoch 002/80 | loss=0.6274 | train_acc=0.6479
+[final] Epoch 003/80 | loss=0.6093 | train_acc=0.6675
+[final] Epoch 004/80 | loss=0.6043 | train_acc=0.6708
+[final] Epoch 005/80 | loss=0.5917 | train_acc=0.6821
+[final] Epoch 006/80 | loss=0.5825 | train_acc=0.6908
+[final] Epoch 007/80 | loss=0.5777 | train_acc=0.6971
+[final] Epoch 008/80 | loss=0.5626 | train_acc=0.7067
+[final] Epoch 009/80 | loss=0.5498 | train_acc=0.7096
+[final] Epoch 010/80 | loss=0.5423 | train_acc=0.7275
+[final] Epoch 011/80 | loss=0.5399 | train_acc=0.7396
+[final] Epoch 012/80 | loss=0.5198 | train_acc=0.7462
+[final] Epoch 013/80 | loss=0.5025 | train_acc=0.7542
+[final] Epoch 014/80 | loss=0.4991 | train_acc=0.7538
+[final] Epoch 015/80 | loss=0.4827 | train_acc=0.7704
+[final] Epoch 016/80 | loss=0.4817 | train_acc=0.7642
+[final] Epoch 017/80 | loss=0.4601 | train_acc=0.7746
+[final] Epoch 018/80 | loss=0.4444 | train_acc=0.7796
+[final] Epoch 019/80 | loss=0.4447 | train_acc=0.7800
+[final] Epoch 020/80 | loss=0.4313 | train_acc=0.7925
+[final] Epoch 021/80 | loss=0.4263 | train_acc=0.7958
+[final] Epoch 022/80 | loss=0.4119 | train_acc=0.8117
+[final] Epoch 023/80 | loss=0.3963 | train_acc=0.8179
+[final] Epoch 024/80 | loss=0.3933 | train_acc=0.8092
+[final] Epoch 025/80 | loss=0.3669 | train_acc=0.8275
+[final] Epoch 026/80 | loss=0.3675 | train_acc=0.8250
+[final] Epoch 027/80 | loss=0.3525 | train_acc=0.8475
+[final] Epoch 028/80 | loss=0.3287 | train_acc=0.8287
+[final] Epoch 029/80 | loss=0.3205 | train_acc=0.8500
+[final] Epoch 030/80 | loss=0.3232 | train_acc=0.8458
+[final] Epoch 031/80 | loss=0.3311 | train_acc=0.8525
+[final] Epoch 032/80 | loss=0.3067 | train_acc=0.8579
+[final] Epoch 033/80 | loss=0.2900 | train_acc=0.8654
+[final] Epoch 034/80 | loss=0.2829 | train_acc=0.8750
+[final] Epoch 035/80 | loss=0.2797 | train_acc=0.8696
+[final] Epoch 036/80 | loss=0.2652 | train_acc=0.8750
+[final] Epoch 037/80 | loss=0.2696 | train_acc=0.8804
+[final] Epoch 038/80 | loss=0.2713 | train_acc=0.8700
+[final] Epoch 039/80 | loss=0.2642 | train_acc=0.8779
+[final] Epoch 040/80 | loss=0.2764 | train_acc=0.8742
+[final] Epoch 041/80 | loss=0.2490 | train_acc=0.8767
+[final] Epoch 042/80 | loss=0.2404 | train_acc=0.8829
+[final] Epoch 043/80 | loss=0.2276 | train_acc=0.8942
+[final] Epoch 044/80 | loss=0.2442 | train_acc=0.8812
+[final] Epoch 045/80 | loss=0.2042 | train_acc=0.9038
+[final] Epoch 046/80 | loss=0.2254 | train_acc=0.8925
+[final] Epoch 047/80 | loss=0.2154 | train_acc=0.8883
+[final] Epoch 048/80 | loss=0.2109 | train_acc=0.9012
+[final] Epoch 049/80 | loss=0.1978 | train_acc=0.9000
+[final] Epoch 050/80 | loss=0.2274 | train_acc=0.8888
+[final] Epoch 051/80 | loss=0.1869 | train_acc=0.9087
+[final] Epoch 052/80 | loss=0.2047 | train_acc=0.8962
+[final] Epoch 053/80 | loss=0.2079 | train_acc=0.8975
+[final] Epoch 054/80 | loss=0.2112 | train_acc=0.8992
+[final] Epoch 055/80 | loss=0.1804 | train_acc=0.9108
+[final] Epoch 056/80 | loss=0.1868 | train_acc=0.9071
+[final] Epoch 057/80 | loss=0.1891 | train_acc=0.9058
+[final] Epoch 058/80 | loss=0.1821 | train_acc=0.9163
+[final] Epoch 059/80 | loss=0.1693 | train_acc=0.9050
+[final] Epoch 060/80 | loss=0.1618 | train_acc=0.9258
+[final] Epoch 061/80 | loss=0.1723 | train_acc=0.9125
+[final] Epoch 062/80 | loss=0.1758 | train_acc=0.9087
+[final] Epoch 063/80 | loss=0.1609 | train_acc=0.9150
+[final] Epoch 064/80 | loss=0.1684 | train_acc=0.9204
+[final] Epoch 065/80 | loss=0.1646 | train_acc=0.9146
+[final] Epoch 066/80 | loss=0.1624 | train_acc=0.9125
+[final] Epoch 067/80 | loss=0.1575 | train_acc=0.9158
+[final] Epoch 068/80 | loss=0.1912 | train_acc=0.9058
+[final] Epoch 069/80 | loss=0.1611 | train_acc=0.9200
+[final] Epoch 070/80 | loss=0.1695 | train_acc=0.9163
+[final] Epoch 071/80 | loss=0.1725 | train_acc=0.9146
+[final] Epoch 072/80 | loss=0.1619 | train_acc=0.9183
+[final] Epoch 073/80 | loss=0.1706 | train_acc=0.9142
+[final] Epoch 074/80 | loss=0.1543 | train_acc=0.9187
+[final] Epoch 075/80 | loss=0.1655 | train_acc=0.9213
+[final] Epoch 076/80 | loss=0.1353 | train_acc=0.9296
+[final] Epoch 077/80 | loss=0.1508 | train_acc=0.9204
+[final] Epoch 078/80 | loss=0.1271 | train_acc=0.9363
+[final] Epoch 079/80 | loss=0.1365 | train_acc=0.9300
+[final] Epoch 080/80 | loss=0.1233 | train_acc=0.9358
+Saved final checkpoint: /home/uu202313427/DGCNN/outputs/checkpoints/dgcnn_final_de_w10p0_s10p0_subject_minmax_seed42.pt
+Predicting test windows and aggregating trials...
+
+==== submission preview ====
+     user_id  trial_id  Emotion_label
+0    P_test1         1              0
+1    P_test1         2              1
+2    P_test1         3              0
+3    P_test1         4              1
+4    P_test1         5              1
+5    P_test1         6              0
+6    P_test1         7              1
+7    P_test1         8              0
+8   P_test10         1              1
+9   P_test10         2              1
+10  P_test10         3              1
+11  P_test10         4              1
+12  P_test10         5              0
+13  P_test10         6              1
+14  P_test10         7              0
+15  P_test10         8              1
+16   P_test2         1              0
+17   P_test2         2              1
+18   P_test2         3              1
+19   P_test2         4              1
+
+Saved submission files:
+  /home/uu202313427/DGCNN/outputs/submissions/submission_dgcnn_de_w10p0_s10p0_subject_minmax_seed42.xlsx
+  /home/uu202313427/DGCNN/outputs/submissions/submission_dgcnn_de_w10p0_s10p0_subject_minmax_seed42.csv
+  /home/uu202313427/DGCNN/outputs/submissions/submission_dgcnn_de_w10p0_s10p0_subject_minmax_seed42_with_prob.xlsx

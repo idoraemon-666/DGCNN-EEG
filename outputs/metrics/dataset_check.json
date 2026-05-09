@@ -1,0 +1,133 @@
+{
+  "root": "/home/uu202313427/DGCNN",
+  "counts": {
+    "DEP": 20,
+    "HC": 40,
+    "test": 10
+  },
+  "preview": [
+    {
+      "path": "/home/uu202313427/DGCNN/data/raw/train/DEP/DEP1003timedata.mat",
+      "kind": "train",
+      "keys": {
+        "EEG_data_neu": [
+          50000,
+          30
+        ],
+        "EEG_data_pos": [
+          50000,
+          30
+        ]
+      },
+      "group": "DEP"
+    },
+    {
+      "path": "/home/uu202313427/DGCNN/data/raw/train/DEP/DEP1008timedata.mat",
+      "kind": "train",
+      "keys": {
+        "EEG_data_neu": [
+          50000,
+          30
+        ],
+        "EEG_data_pos": [
+          50000,
+          30
+        ]
+      },
+      "group": "DEP"
+    },
+    {
+      "path": "/home/uu202313427/DGCNN/data/raw/train/DEP/DEP1010timedata.mat",
+      "kind": "train",
+      "keys": {
+        "EEG_data_neu": [
+          50000,
+          30
+        ],
+        "EEG_data_pos": [
+          50000,
+          30
+        ]
+      },
+      "group": "DEP"
+    },
+    {
+      "path": "/home/uu202313427/DGCNN/data/raw/train/HC/HC1003timedata.mat",
+      "kind": "train",
+      "keys": {
+        "EEG_data_neu": [
+          50000,
+          30
+        ],
+        "EEG_data_pos": [
+          50000,
+          30
+        ]
+      },
+      "group": "HC"
+    },
+    {
+      "path": "/home/uu202313427/DGCNN/data/raw/train/HC/HC1005timedata.mat",
+      "kind": "train",
+      "keys": {
+        "EEG_data_neu": [
+          50000,
+          30
+        ],
+        "EEG_data_pos": [
+          50000,
+          30
+        ]
+      },
+      "group": "HC"
+    },
+    {
+      "path": "/home/uu202313427/DGCNN/data/raw/train/HC/HC1006timedata.mat",
+      "kind": "train",
+      "keys": {
+        "EEG_data_neu": [
+          50000,
+          30
+        ],
+        "EEG_data_pos": [
+          50000,
+          30
+        ]
+      },
+      "group": "HC"
+    },
+    {
+      "path": "/home/uu202313427/DGCNN/data/raw/test/P_test1.mat",
+      "kind": "test",
+      "keys": {
+        "test_eeg_c": [
+          30,
+          20000
+        ]
+      },
+      "group": "test"
+    },
+    {
+      "path": "/home/uu202313427/DGCNN/data/raw/test/P_test10.mat",
+      "kind": "test",
+      "keys": {
+        "test_eeg_c": [
+          30,
+          20000
+        ]
+      },
+      "group": "test"
+    },
+    {
+      "path": "/home/uu202313427/DGCNN/data/raw/test/P_test2.mat",
+      "kind": "test",
+      "keys": {
+        "test_eeg_c": [
+          30,
+          20000
+        ]
+      },
+      "group": "test"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "args": {
+    "root": ".",
+    "window_sec": 10.0,
+    "stride_sec": 10.0,
+    "norm": "subject_minmax",
+    "epochs": 80,
+    "batch_size": 64,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "k_adj": 3,
+    "graph_out": 64,
+    "dropout": 0.5,
+    "seed": 42,
+    "num_threads": 4
+  },
+  "checkpoint": "/home/uu202313427/DGCNN/outputs/checkpoints/dgcnn_final_de_w10p0_s10p0_subject_minmax_seed42.pt",
+  "train_metrics": {
+    "train_loss": 0.12332142760356267,
+    "train_acc": 0.9358333333333333
+  }
+}

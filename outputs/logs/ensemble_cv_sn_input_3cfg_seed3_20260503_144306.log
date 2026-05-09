@@ -1,0 +1,107 @@
+nohup: ignoring input
+Experiment: CV probability average ensemble for SN-input DGCNN
+Cache: de_w10p0_s10p0_sn_input_zscore
+Configs: [(5, 128), (7, 128), (5, 256)]
+Weights: [0.3333333333333333, 0.3333333333333333, 0.3333333333333333]
+X=(2400, 30, 5), y=(2400,), subjects=60, device=cuda
+
+================================================================================
+Fold 1/5 | train_subjects=48 | val_subjects=12
+Val groups: {'HC': 8, 'DEP': 4}
+[k5_g128] Loading checkpoint: /home/uu202313427/DGCNN/outputs/checkpoints_sn_input/dgcnn_sn_input_cv_fold1_de_w10p0_s10p0_sn_input_zscore_k5_g128_seed3.pt
+[k5_g128] trial_acc=0.7917 | trial_auc=0.8389756944444444
+[k7_g128] Loading checkpoint: /home/uu202313427/DGCNN/outputs/checkpoints_sn_input/dgcnn_sn_input_cv_fold1_de_w10p0_s10p0_sn_input_zscore_k7_g128_seed3.pt
+[k7_g128] trial_acc=0.7812 | trial_auc=0.8437499999999999
+[k5_g256] Loading checkpoint: /home/uu202313427/DGCNN/outputs/checkpoints_sn_input/dgcnn_sn_input_cv_fold1_de_w10p0_s10p0_sn_input_zscore_k5_g256_seed3.pt
+[k5_g256] trial_acc=0.7604 | trial_auc=0.81640625
+[ENSEMBLE] trial_acc=0.7604 | trial_auc=0.8424479166666667 | class0=0.75 | class1=0.7708333333333334 | groups={'DEP': 0.6875, 'HC': 0.796875}
+
+================================================================================
+Fold 2/5 | train_subjects=48 | val_subjects=12
+Val groups: {'HC': 8, 'DEP': 4}
+[k5_g128] Loading checkpoint: /home/uu202313427/DGCNN/outputs/checkpoints_sn_input/dgcnn_sn_input_cv_fold2_de_w10p0_s10p0_sn_input_zscore_k5_g128_seed3.pt
+[k5_g128] trial_acc=0.8333 | trial_auc=0.8736979166666666
+[k7_g128] Loading checkpoint: /home/uu202313427/DGCNN/outputs/checkpoints_sn_input/dgcnn_sn_input_cv_fold2_de_w10p0_s10p0_sn_input_zscore_k7_g128_seed3.pt
+[k7_g128] trial_acc=0.8333 | trial_auc=0.8472222222222222
+[k5_g256] Loading checkpoint: /home/uu202313427/DGCNN/outputs/checkpoints_sn_input/dgcnn_sn_input_cv_fold2_de_w10p0_s10p0_sn_input_zscore_k5_g256_seed3.pt
+[k5_g256] trial_acc=0.8438 | trial_auc=0.8797743055555556
+[ENSEMBLE] trial_acc=0.8229 | trial_auc=0.8702256944444445 | class0=0.8333333333333334 | class1=0.8125 | groups={'DEP': 0.8125, 'HC': 0.828125}
+
+================================================================================
+Fold 3/5 | train_subjects=48 | val_subjects=12
+Val groups: {'HC': 8, 'DEP': 4}
+[k5_g128] Loading checkpoint: /home/uu202313427/DGCNN/outputs/checkpoints_sn_input/dgcnn_sn_input_cv_fold3_de_w10p0_s10p0_sn_input_zscore_k5_g128_seed3.pt
+[k5_g128] trial_acc=0.8646 | trial_auc=0.9244791666666665
+[k7_g128] Loading checkpoint: /home/uu202313427/DGCNN/outputs/checkpoints_sn_input/dgcnn_sn_input_cv_fold3_de_w10p0_s10p0_sn_input_zscore_k7_g128_seed3.pt
+[k7_g128] trial_acc=0.8854 | trial_auc=0.9340277777777778
+[k5_g256] Loading checkpoint: /home/uu202313427/DGCNN/outputs/checkpoints_sn_input/dgcnn_sn_input_cv_fold3_de_w10p0_s10p0_sn_input_zscore_k5_g256_seed3.pt
+[k5_g256] trial_acc=0.8854 | trial_auc=0.9340277777777778
+[ENSEMBLE] trial_acc=0.8750 | trial_auc=0.9357638888888888 | class0=0.8541666666666666 | class1=0.8958333333333334 | groups={'DEP': 0.75, 'HC': 0.9375}
+
+================================================================================
+Fold 4/5 | train_subjects=48 | val_subjects=12
+Val groups: {'HC': 8, 'DEP': 4}
+[k5_g128] Loading checkpoint: /home/uu202313427/DGCNN/outputs/checkpoints_sn_input/dgcnn_sn_input_cv_fold4_de_w10p0_s10p0_sn_input_zscore_k5_g128_seed3.pt
+[k5_g128] trial_acc=0.8333 | trial_auc=0.8841145833333334
+[k7_g128] Loading checkpoint: /home/uu202313427/DGCNN/outputs/checkpoints_sn_input/dgcnn_sn_input_cv_fold4_de_w10p0_s10p0_sn_input_zscore_k7_g128_seed3.pt
+[k7_g128] trial_acc=0.8125 | trial_auc=0.8841145833333333
+[k5_g256] Loading checkpoint: /home/uu202313427/DGCNN/outputs/checkpoints_sn_input/dgcnn_sn_input_cv_fold4_de_w10p0_s10p0_sn_input_zscore_k5_g256_seed3.pt
+[k5_g256] trial_acc=0.8125 | trial_auc=0.8888888888888888
+[ENSEMBLE] trial_acc=0.8229 | trial_auc=0.8880208333333334 | class0=0.875 | class1=0.7708333333333334 | groups={'DEP': 0.78125, 'HC': 0.84375}
+
+================================================================================
+Fold 5/5 | train_subjects=48 | val_subjects=12
+Val groups: {'HC': 8, 'DEP': 4}
+[k5_g128] Loading checkpoint: /home/uu202313427/DGCNN/outputs/checkpoints_sn_input/dgcnn_sn_input_cv_fold5_de_w10p0_s10p0_sn_input_zscore_k5_g128_seed3.pt
+[k5_g128] trial_acc=0.8542 | trial_auc=0.8884548611111112
+[k7_g128] Loading checkpoint: /home/uu202313427/DGCNN/outputs/checkpoints_sn_input/dgcnn_sn_input_cv_fold5_de_w10p0_s10p0_sn_input_zscore_k7_g128_seed3.pt
+[k7_g128] trial_acc=0.8333 | trial_auc=0.8936631944444444
+[k5_g256] Loading checkpoint: /home/uu202313427/DGCNN/outputs/checkpoints_sn_input/dgcnn_sn_input_cv_fold5_de_w10p0_s10p0_sn_input_zscore_k5_g256_seed3.pt
+[k5_g256] trial_acc=0.8646 | trial_auc=0.8919270833333333
+[ENSEMBLE] trial_acc=0.8542 | trial_auc=0.8949652777777778 | class0=0.8958333333333334 | class1=0.8125 | groups={'DEP': 0.75, 'HC': 0.90625}
+
+==== Ensemble CV summary ====
+   window_acc  window_balanced_acc  ...  seed                    configs
+0    0.687500             0.687500  ...     3  k5_g128__k7_g128__k5_g256
+1    0.710417             0.710417  ...     3  k5_g128__k7_g128__k5_g256
+2    0.768750             0.768750  ...     3  k5_g128__k7_g128__k5_g256
+3    0.714583             0.714583  ...     3  k5_g128__k7_g128__k5_g256
+4    0.745833             0.745833  ...     3  k5_g128__k7_g128__k5_g256
+
+[5 rows x 13 columns]
+
+Mean metrics:
+window_acc             0.725417
+window_balanced_acc    0.725417
+window_auc             0.795288
+trial_acc              0.827083
+trial_balanced_acc     0.827083
+trial_auc              0.886285
+trial_acc_class_0      0.841667
+trial_acc_class_1      0.812500
+trial_acc_group_DEP    0.756250
+trial_acc_group_HC     0.862500
+fold                   3.000000
+seed                   3.000000
+dtype: float64
+
+Std metrics:
+window_acc             0.031917
+window_balanced_acc    0.031917
+window_auc             0.039273
+trial_acc              0.043326
+trial_balanced_acc     0.043326
+trial_auc              0.034301
+trial_acc_class_0      0.056289
+trial_acc_class_1      0.051031
+trial_acc_group_DEP    0.046351
+trial_acc_group_HC     0.057834
+fold                   1.581139
+seed                   0.000000
+dtype: float64
+
+Saved:
+  /home/uu202313427/DGCNN/outputs/ensembles_sn_input/metrics_ensemble_cv_sn_input_de_w10p0_s10p0_sn_input_zscore_k5_g128__k7_g128__k5_g256_seed3_20260503_144311.csv
+  /home/uu202313427/DGCNN/outputs/ensembles_sn_input/individual_metrics_ensemble_cv_sn_input_de_w10p0_s10p0_sn_input_zscore_k5_g128__k7_g128__k5_g256_seed3_20260503_144311.csv
+  /home/uu202313427/DGCNN/outputs/ensembles_sn_input/oof_trial_probs_ensemble_cv_sn_input_de_w10p0_s10p0_sn_input_zscore_k5_g128__k7_g128__k5_g256_seed3_20260503_144311.csv
+  /home/uu202313427/DGCNN/outputs/ensembles_sn_input/summary_ensemble_cv_sn_input_de_w10p0_s10p0_sn_input_zscore_k5_g128__k7_g128__k5_g256_seed3_20260503_144311.json

@@ -1,0 +1,257 @@
+nohup: ignoring input
+X=(2400, 30, 5), y=(2400,), subjects=60, device=cuda
+
+================================================================================
+Fold 1/5
+Train subjects: 48 | Val subjects: 12
+Val subject groups: {'HC': 8, 'DEP': 4}
+[fold 1] Epoch 001/120 | loss=0.7033 | train_acc=0.5703 | val_window_acc=0.6396 | val_trial_acc=0.7083
+[fold 1] Epoch 002/120 | loss=0.6329 | train_acc=0.6510 | val_window_acc=0.6667 | val_trial_acc=0.7292
+[fold 1] Epoch 003/120 | loss=0.6190 | train_acc=0.6630 | val_window_acc=0.6625 | val_trial_acc=0.6771
+[fold 1] Epoch 004/120 | loss=0.6157 | train_acc=0.6833 | val_window_acc=0.6458 | val_trial_acc=0.7500
+[fold 1] Epoch 005/120 | loss=0.6006 | train_acc=0.6766 | val_window_acc=0.6562 | val_trial_acc=0.7292
+[fold 1] Epoch 006/120 | loss=0.5996 | train_acc=0.6880 | val_window_acc=0.6667 | val_trial_acc=0.7604
+[fold 1] Epoch 007/120 | loss=0.5773 | train_acc=0.7021 | val_window_acc=0.6667 | val_trial_acc=0.7500
+[fold 1] Epoch 008/120 | loss=0.5652 | train_acc=0.7031 | val_window_acc=0.6562 | val_trial_acc=0.7396
+[fold 1] Epoch 009/120 | loss=0.5603 | train_acc=0.7161 | val_window_acc=0.6521 | val_trial_acc=0.7500
+[fold 1] Epoch 010/120 | loss=0.5437 | train_acc=0.7307 | val_window_acc=0.6646 | val_trial_acc=0.7396
+[fold 1] Epoch 011/120 | loss=0.5534 | train_acc=0.7286 | val_window_acc=0.6708 | val_trial_acc=0.7604
+[fold 1] Epoch 012/120 | loss=0.5278 | train_acc=0.7208 | val_window_acc=0.6771 | val_trial_acc=0.7708
+[fold 1] Epoch 013/120 | loss=0.5175 | train_acc=0.7531 | val_window_acc=0.6646 | val_trial_acc=0.7604
+[fold 1] Epoch 014/120 | loss=0.5049 | train_acc=0.7557 | val_window_acc=0.6729 | val_trial_acc=0.7604
+[fold 1] Epoch 015/120 | loss=0.4960 | train_acc=0.7552 | val_window_acc=0.6646 | val_trial_acc=0.7917
+[fold 1] Epoch 016/120 | loss=0.4890 | train_acc=0.7682 | val_window_acc=0.6646 | val_trial_acc=0.7917
+[fold 1] Epoch 017/120 | loss=0.4723 | train_acc=0.7849 | val_window_acc=0.6667 | val_trial_acc=0.8021
+[fold 1] Epoch 018/120 | loss=0.4639 | train_acc=0.7839 | val_window_acc=0.6625 | val_trial_acc=0.7292
+[fold 1] Epoch 019/120 | loss=0.4585 | train_acc=0.7891 | val_window_acc=0.6771 | val_trial_acc=0.7500
+[fold 1] Epoch 020/120 | loss=0.4292 | train_acc=0.7984 | val_window_acc=0.6813 | val_trial_acc=0.7917
+[fold 1] Epoch 021/120 | loss=0.4300 | train_acc=0.7953 | val_window_acc=0.6896 | val_trial_acc=0.7604
+[fold 1] Epoch 022/120 | loss=0.4044 | train_acc=0.8260 | val_window_acc=0.6750 | val_trial_acc=0.8125
+[fold 1] Epoch 023/120 | loss=0.3861 | train_acc=0.8370 | val_window_acc=0.6708 | val_trial_acc=0.7812
+[fold 1] Epoch 024/120 | loss=0.3823 | train_acc=0.8307 | val_window_acc=0.6750 | val_trial_acc=0.7292
+[fold 1] Epoch 025/120 | loss=0.3726 | train_acc=0.8385 | val_window_acc=0.6583 | val_trial_acc=0.7083
+[fold 1] Epoch 026/120 | loss=0.3641 | train_acc=0.8406 | val_window_acc=0.6875 | val_trial_acc=0.7708
+[fold 1] Epoch 027/120 | loss=0.3636 | train_acc=0.8375 | val_window_acc=0.6896 | val_trial_acc=0.7500
+[fold 1] Epoch 028/120 | loss=0.3536 | train_acc=0.8396 | val_window_acc=0.6667 | val_trial_acc=0.7604
+[fold 1] Epoch 029/120 | loss=0.3154 | train_acc=0.8474 | val_window_acc=0.6896 | val_trial_acc=0.7812
+[fold 1] Epoch 030/120 | loss=0.3168 | train_acc=0.8578 | val_window_acc=0.6750 | val_trial_acc=0.7708
+[fold 1] Epoch 031/120 | loss=0.2989 | train_acc=0.8740 | val_window_acc=0.6771 | val_trial_acc=0.7604
+[fold 1] Epoch 032/120 | loss=0.2814 | train_acc=0.8786 | val_window_acc=0.6708 | val_trial_acc=0.7708
+[fold 1] Epoch 033/120 | loss=0.2529 | train_acc=0.8922 | val_window_acc=0.6833 | val_trial_acc=0.7708
+[fold 1] Epoch 034/120 | loss=0.2545 | train_acc=0.8885 | val_window_acc=0.6708 | val_trial_acc=0.7396
+[fold 1] Epoch 035/120 | loss=0.2369 | train_acc=0.8974 | val_window_acc=0.6687 | val_trial_acc=0.7708
+[fold 1] Epoch 036/120 | loss=0.2260 | train_acc=0.9010 | val_window_acc=0.6646 | val_trial_acc=0.7604
+[fold 1] Epoch 037/120 | loss=0.2309 | train_acc=0.8932 | val_window_acc=0.6792 | val_trial_acc=0.7604
+[fold 1] Epoch 038/120 | loss=0.2208 | train_acc=0.9120 | val_window_acc=0.6917 | val_trial_acc=0.7604
+[fold 1] Epoch 039/120 | loss=0.2008 | train_acc=0.9109 | val_window_acc=0.6792 | val_trial_acc=0.7500
+[fold 1] Epoch 040/120 | loss=0.2171 | train_acc=0.9062 | val_window_acc=0.6687 | val_trial_acc=0.7500
+[fold 1] Epoch 041/120 | loss=0.1948 | train_acc=0.9115 | val_window_acc=0.6833 | val_trial_acc=0.7604
+[fold 1] Epoch 042/120 | loss=0.1938 | train_acc=0.9099 | val_window_acc=0.6958 | val_trial_acc=0.7812
+[fold 1] Early stopping at epoch 42; best_trial_acc=0.8125
+Saved fold checkpoint: /home/uu202313427/DGCNN/outputs/checkpoints/dgcnn_cv_fold1_de_w10p0_s10p0_subject_minmax.pt
+
+================================================================================
+Fold 2/5
+Train subjects: 48 | Val subjects: 12
+Val subject groups: {'HC': 8, 'DEP': 4}
+[fold 2] Epoch 001/120 | loss=0.6681 | train_acc=0.6167 | val_window_acc=0.6562 | val_trial_acc=0.7396
+[fold 2] Epoch 002/120 | loss=0.6251 | train_acc=0.6526 | val_window_acc=0.6521 | val_trial_acc=0.7500
+[fold 2] Epoch 003/120 | loss=0.6071 | train_acc=0.6578 | val_window_acc=0.6750 | val_trial_acc=0.7396
+[fold 2] Epoch 004/120 | loss=0.6019 | train_acc=0.6724 | val_window_acc=0.6813 | val_trial_acc=0.7292
+[fold 2] Epoch 005/120 | loss=0.5930 | train_acc=0.6625 | val_window_acc=0.6625 | val_trial_acc=0.7396
+[fold 2] Epoch 006/120 | loss=0.5781 | train_acc=0.6948 | val_window_acc=0.6813 | val_trial_acc=0.7500
+[fold 2] Epoch 007/120 | loss=0.5652 | train_acc=0.7036 | val_window_acc=0.6729 | val_trial_acc=0.7396
+[fold 2] Epoch 008/120 | loss=0.5590 | train_acc=0.7047 | val_window_acc=0.6771 | val_trial_acc=0.7396
+[fold 2] Epoch 009/120 | loss=0.5408 | train_acc=0.7198 | val_window_acc=0.6792 | val_trial_acc=0.7188
+[fold 2] Epoch 010/120 | loss=0.5375 | train_acc=0.7286 | val_window_acc=0.6875 | val_trial_acc=0.7708
+[fold 2] Epoch 011/120 | loss=0.5201 | train_acc=0.7406 | val_window_acc=0.7083 | val_trial_acc=0.7604
+[fold 2] Epoch 012/120 | loss=0.5058 | train_acc=0.7443 | val_window_acc=0.7083 | val_trial_acc=0.7604
+[fold 2] Epoch 013/120 | loss=0.4848 | train_acc=0.7656 | val_window_acc=0.7083 | val_trial_acc=0.7292
+[fold 2] Epoch 014/120 | loss=0.4749 | train_acc=0.7677 | val_window_acc=0.6958 | val_trial_acc=0.7708
+[fold 2] Epoch 015/120 | loss=0.4612 | train_acc=0.7812 | val_window_acc=0.7125 | val_trial_acc=0.7604
+[fold 2] Epoch 016/120 | loss=0.4713 | train_acc=0.7714 | val_window_acc=0.7021 | val_trial_acc=0.7604
+[fold 2] Epoch 017/120 | loss=0.4449 | train_acc=0.7807 | val_window_acc=0.6979 | val_trial_acc=0.7917
+[fold 2] Epoch 018/120 | loss=0.4307 | train_acc=0.8052 | val_window_acc=0.7104 | val_trial_acc=0.7604
+[fold 2] Epoch 019/120 | loss=0.4129 | train_acc=0.8083 | val_window_acc=0.7000 | val_trial_acc=0.7812
+[fold 2] Epoch 020/120 | loss=0.4063 | train_acc=0.8042 | val_window_acc=0.6958 | val_trial_acc=0.7292
+[fold 2] Epoch 021/120 | loss=0.3889 | train_acc=0.8260 | val_window_acc=0.7125 | val_trial_acc=0.7917
+[fold 2] Epoch 022/120 | loss=0.3729 | train_acc=0.8276 | val_window_acc=0.7167 | val_trial_acc=0.7708
+[fold 2] Epoch 023/120 | loss=0.3764 | train_acc=0.8323 | val_window_acc=0.7250 | val_trial_acc=0.7604
+[fold 2] Epoch 024/120 | loss=0.3479 | train_acc=0.8500 | val_window_acc=0.7125 | val_trial_acc=0.7604
+[fold 2] Epoch 025/120 | loss=0.3286 | train_acc=0.8500 | val_window_acc=0.6937 | val_trial_acc=0.7500
+[fold 2] Epoch 026/120 | loss=0.3150 | train_acc=0.8635 | val_window_acc=0.7083 | val_trial_acc=0.7188
+[fold 2] Epoch 027/120 | loss=0.2877 | train_acc=0.8781 | val_window_acc=0.7146 | val_trial_acc=0.7604
+[fold 2] Epoch 028/120 | loss=0.2877 | train_acc=0.8755 | val_window_acc=0.7063 | val_trial_acc=0.7604
+[fold 2] Epoch 029/120 | loss=0.2756 | train_acc=0.8828 | val_window_acc=0.7083 | val_trial_acc=0.7500
+[fold 2] Epoch 030/120 | loss=0.2549 | train_acc=0.8844 | val_window_acc=0.7063 | val_trial_acc=0.7708
+[fold 2] Epoch 031/120 | loss=0.2520 | train_acc=0.8911 | val_window_acc=0.6958 | val_trial_acc=0.7604
+[fold 2] Epoch 032/120 | loss=0.2412 | train_acc=0.8958 | val_window_acc=0.7083 | val_trial_acc=0.7604
+[fold 2] Epoch 033/120 | loss=0.2467 | train_acc=0.8922 | val_window_acc=0.7063 | val_trial_acc=0.7500
+[fold 2] Epoch 034/120 | loss=0.2333 | train_acc=0.9078 | val_window_acc=0.7146 | val_trial_acc=0.7917
+[fold 2] Epoch 035/120 | loss=0.2246 | train_acc=0.9094 | val_window_acc=0.7104 | val_trial_acc=0.8021
+[fold 2] Epoch 036/120 | loss=0.2157 | train_acc=0.9057 | val_window_acc=0.7083 | val_trial_acc=0.7812
+[fold 2] Epoch 037/120 | loss=0.1969 | train_acc=0.9182 | val_window_acc=0.7104 | val_trial_acc=0.7917
+[fold 2] Epoch 038/120 | loss=0.1966 | train_acc=0.9255 | val_window_acc=0.7125 | val_trial_acc=0.7812
+[fold 2] Epoch 039/120 | loss=0.1932 | train_acc=0.9229 | val_window_acc=0.7146 | val_trial_acc=0.7917
+[fold 2] Epoch 040/120 | loss=0.1850 | train_acc=0.9255 | val_window_acc=0.7083 | val_trial_acc=0.7708
+[fold 2] Epoch 041/120 | loss=0.1741 | train_acc=0.9391 | val_window_acc=0.7042 | val_trial_acc=0.7708
+[fold 2] Epoch 042/120 | loss=0.1830 | train_acc=0.9266 | val_window_acc=0.7063 | val_trial_acc=0.7708
+[fold 2] Epoch 043/120 | loss=0.1831 | train_acc=0.9276 | val_window_acc=0.7188 | val_trial_acc=0.7708
+[fold 2] Epoch 044/120 | loss=0.1727 | train_acc=0.9271 | val_window_acc=0.7229 | val_trial_acc=0.7812
+[fold 2] Epoch 045/120 | loss=0.1661 | train_acc=0.9333 | val_window_acc=0.7104 | val_trial_acc=0.7500
+[fold 2] Epoch 046/120 | loss=0.1598 | train_acc=0.9328 | val_window_acc=0.7229 | val_trial_acc=0.7708
+[fold 2] Epoch 047/120 | loss=0.1519 | train_acc=0.9427 | val_window_acc=0.7083 | val_trial_acc=0.7604
+[fold 2] Epoch 048/120 | loss=0.1620 | train_acc=0.9307 | val_window_acc=0.7063 | val_trial_acc=0.7917
+[fold 2] Epoch 049/120 | loss=0.1432 | train_acc=0.9474 | val_window_acc=0.7125 | val_trial_acc=0.7500
+[fold 2] Epoch 050/120 | loss=0.1543 | train_acc=0.9380 | val_window_acc=0.7167 | val_trial_acc=0.7708
+[fold 2] Epoch 051/120 | loss=0.1279 | train_acc=0.9526 | val_window_acc=0.7021 | val_trial_acc=0.7604
+[fold 2] Epoch 052/120 | loss=0.1401 | train_acc=0.9443 | val_window_acc=0.7021 | val_trial_acc=0.7500
+[fold 2] Epoch 053/120 | loss=0.1328 | train_acc=0.9469 | val_window_acc=0.7125 | val_trial_acc=0.7604
+[fold 2] Epoch 054/120 | loss=0.1407 | train_acc=0.9417 | val_window_acc=0.7125 | val_trial_acc=0.7604
+[fold 2] Epoch 055/120 | loss=0.1324 | train_acc=0.9516 | val_window_acc=0.7104 | val_trial_acc=0.7604
+[fold 2] Early stopping at epoch 55; best_trial_acc=0.8021
+Saved fold checkpoint: /home/uu202313427/DGCNN/outputs/checkpoints/dgcnn_cv_fold2_de_w10p0_s10p0_subject_minmax.pt
+
+================================================================================
+Fold 3/5
+Train subjects: 48 | Val subjects: 12
+Val subject groups: {'HC': 8, 'DEP': 4}
+[fold 3] Epoch 001/120 | loss=0.6853 | train_acc=0.6062 | val_window_acc=0.6604 | val_trial_acc=0.7292
+[fold 3] Epoch 002/120 | loss=0.6318 | train_acc=0.6312 | val_window_acc=0.6729 | val_trial_acc=0.7396
+[fold 3] Epoch 003/120 | loss=0.6149 | train_acc=0.6583 | val_window_acc=0.6833 | val_trial_acc=0.6979
+[fold 3] Epoch 004/120 | loss=0.6031 | train_acc=0.6839 | val_window_acc=0.6625 | val_trial_acc=0.7083
+[fold 3] Epoch 005/120 | loss=0.5857 | train_acc=0.6661 | val_window_acc=0.6813 | val_trial_acc=0.7188
+[fold 3] Epoch 006/120 | loss=0.5818 | train_acc=0.6901 | val_window_acc=0.6917 | val_trial_acc=0.7396
+[fold 3] Epoch 007/120 | loss=0.5727 | train_acc=0.6896 | val_window_acc=0.6833 | val_trial_acc=0.7292
+[fold 3] Epoch 008/120 | loss=0.5653 | train_acc=0.7031 | val_window_acc=0.6833 | val_trial_acc=0.7188
+[fold 3] Epoch 009/120 | loss=0.5564 | train_acc=0.7125 | val_window_acc=0.6896 | val_trial_acc=0.7604
+[fold 3] Epoch 010/120 | loss=0.5459 | train_acc=0.7198 | val_window_acc=0.6792 | val_trial_acc=0.7604
+[fold 3] Epoch 011/120 | loss=0.5215 | train_acc=0.7432 | val_window_acc=0.6896 | val_trial_acc=0.7500
+[fold 3] Epoch 012/120 | loss=0.5101 | train_acc=0.7396 | val_window_acc=0.6646 | val_trial_acc=0.7083
+[fold 3] Epoch 013/120 | loss=0.4998 | train_acc=0.7495 | val_window_acc=0.6792 | val_trial_acc=0.7083
+[fold 3] Epoch 014/120 | loss=0.4885 | train_acc=0.7432 | val_window_acc=0.6729 | val_trial_acc=0.6979
+[fold 3] Epoch 015/120 | loss=0.4832 | train_acc=0.7552 | val_window_acc=0.6625 | val_trial_acc=0.7292
+[fold 3] Epoch 016/120 | loss=0.4675 | train_acc=0.7745 | val_window_acc=0.6896 | val_trial_acc=0.7500
+[fold 3] Epoch 017/120 | loss=0.4593 | train_acc=0.7688 | val_window_acc=0.6813 | val_trial_acc=0.7708
+[fold 3] Epoch 018/120 | loss=0.4574 | train_acc=0.7656 | val_window_acc=0.7000 | val_trial_acc=0.7500
+[fold 3] Epoch 019/120 | loss=0.4327 | train_acc=0.7911 | val_window_acc=0.6687 | val_trial_acc=0.6979
+[fold 3] Epoch 020/120 | loss=0.4241 | train_acc=0.7880 | val_window_acc=0.6958 | val_trial_acc=0.7188
+[fold 3] Epoch 021/120 | loss=0.4123 | train_acc=0.8047 | val_window_acc=0.6896 | val_trial_acc=0.7083
+[fold 3] Epoch 022/120 | loss=0.4255 | train_acc=0.7880 | val_window_acc=0.6833 | val_trial_acc=0.7083
+[fold 3] Epoch 023/120 | loss=0.3869 | train_acc=0.8141 | val_window_acc=0.6771 | val_trial_acc=0.6979
+[fold 3] Epoch 024/120 | loss=0.3892 | train_acc=0.8036 | val_window_acc=0.6646 | val_trial_acc=0.7396
+[fold 3] Epoch 025/120 | loss=0.3841 | train_acc=0.8010 | val_window_acc=0.6792 | val_trial_acc=0.7292
+[fold 3] Epoch 026/120 | loss=0.3758 | train_acc=0.8182 | val_window_acc=0.6979 | val_trial_acc=0.7500
+[fold 3] Epoch 027/120 | loss=0.3546 | train_acc=0.8151 | val_window_acc=0.6667 | val_trial_acc=0.7083
+[fold 3] Epoch 028/120 | loss=0.3399 | train_acc=0.8177 | val_window_acc=0.6813 | val_trial_acc=0.6875
+[fold 3] Epoch 029/120 | loss=0.3131 | train_acc=0.8370 | val_window_acc=0.6896 | val_trial_acc=0.7188
+[fold 3] Epoch 030/120 | loss=0.3022 | train_acc=0.8531 | val_window_acc=0.6833 | val_trial_acc=0.7188
+[fold 3] Epoch 031/120 | loss=0.3060 | train_acc=0.8427 | val_window_acc=0.6687 | val_trial_acc=0.6979
+[fold 3] Epoch 032/120 | loss=0.3018 | train_acc=0.8547 | val_window_acc=0.6750 | val_trial_acc=0.6979
+[fold 3] Epoch 033/120 | loss=0.3005 | train_acc=0.8547 | val_window_acc=0.6729 | val_trial_acc=0.7188
+[fold 3] Epoch 034/120 | loss=0.3010 | train_acc=0.8505 | val_window_acc=0.6833 | val_trial_acc=0.7188
+[fold 3] Epoch 035/120 | loss=0.2835 | train_acc=0.8609 | val_window_acc=0.6750 | val_trial_acc=0.7292
+[fold 3] Epoch 036/120 | loss=0.2829 | train_acc=0.8568 | val_window_acc=0.6854 | val_trial_acc=0.6979
+[fold 3] Epoch 037/120 | loss=0.2685 | train_acc=0.8740 | val_window_acc=0.6750 | val_trial_acc=0.7188
+[fold 3] Early stopping at epoch 37; best_trial_acc=0.7708
+Saved fold checkpoint: /home/uu202313427/DGCNN/outputs/checkpoints/dgcnn_cv_fold3_de_w10p0_s10p0_subject_minmax.pt
+
+================================================================================
+Fold 4/5
+Train subjects: 48 | Val subjects: 12
+Val subject groups: {'HC': 8, 'DEP': 4}
+[fold 4] Epoch 001/120 | loss=0.7045 | train_acc=0.5781 | val_window_acc=0.6833 | val_trial_acc=0.7500
+[fold 4] Epoch 002/120 | loss=0.6430 | train_acc=0.6339 | val_window_acc=0.6875 | val_trial_acc=0.7292
+[fold 4] Epoch 003/120 | loss=0.6460 | train_acc=0.6214 | val_window_acc=0.6750 | val_trial_acc=0.7188
+[fold 4] Epoch 004/120 | loss=0.6227 | train_acc=0.6443 | val_window_acc=0.6979 | val_trial_acc=0.7604
+[fold 4] Epoch 005/120 | loss=0.6135 | train_acc=0.6599 | val_window_acc=0.6896 | val_trial_acc=0.7396
+[fold 4] Epoch 006/120 | loss=0.6022 | train_acc=0.6750 | val_window_acc=0.7146 | val_trial_acc=0.7708
+[fold 4] Epoch 007/120 | loss=0.5981 | train_acc=0.6786 | val_window_acc=0.7167 | val_trial_acc=0.7917
+[fold 4] Epoch 008/120 | loss=0.5873 | train_acc=0.6911 | val_window_acc=0.7188 | val_trial_acc=0.7917
+[fold 4] Epoch 009/120 | loss=0.5764 | train_acc=0.6958 | val_window_acc=0.7167 | val_trial_acc=0.7917
+[fold 4] Epoch 010/120 | loss=0.5786 | train_acc=0.7094 | val_window_acc=0.7208 | val_trial_acc=0.7917
+[fold 4] Epoch 011/120 | loss=0.5610 | train_acc=0.7036 | val_window_acc=0.7188 | val_trial_acc=0.7708
+[fold 4] Epoch 012/120 | loss=0.5525 | train_acc=0.7188 | val_window_acc=0.7292 | val_trial_acc=0.8021
+[fold 4] Epoch 013/120 | loss=0.5241 | train_acc=0.7302 | val_window_acc=0.6958 | val_trial_acc=0.7396
+[fold 4] Epoch 014/120 | loss=0.5495 | train_acc=0.7260 | val_window_acc=0.7250 | val_trial_acc=0.8125
+[fold 4] Epoch 015/120 | loss=0.4910 | train_acc=0.7396 | val_window_acc=0.7229 | val_trial_acc=0.7812
+[fold 4] Epoch 016/120 | loss=0.4942 | train_acc=0.7620 | val_window_acc=0.7271 | val_trial_acc=0.8021
+[fold 4] Epoch 017/120 | loss=0.4842 | train_acc=0.7615 | val_window_acc=0.7188 | val_trial_acc=0.7812
+[fold 4] Epoch 018/120 | loss=0.4740 | train_acc=0.7672 | val_window_acc=0.7229 | val_trial_acc=0.8021
+[fold 4] Epoch 019/120 | loss=0.4627 | train_acc=0.7812 | val_window_acc=0.7063 | val_trial_acc=0.7812
+[fold 4] Epoch 020/120 | loss=0.4632 | train_acc=0.7760 | val_window_acc=0.7229 | val_trial_acc=0.8125
+[fold 4] Epoch 021/120 | loss=0.4534 | train_acc=0.7635 | val_window_acc=0.7146 | val_trial_acc=0.7812
+[fold 4] Epoch 022/120 | loss=0.4300 | train_acc=0.7964 | val_window_acc=0.7167 | val_trial_acc=0.8125
+[fold 4] Epoch 023/120 | loss=0.4135 | train_acc=0.8057 | val_window_acc=0.7125 | val_trial_acc=0.8125
+[fold 4] Epoch 024/120 | loss=0.3746 | train_acc=0.8146 | val_window_acc=0.7167 | val_trial_acc=0.7812
+[fold 4] Epoch 025/120 | loss=0.3809 | train_acc=0.8229 | val_window_acc=0.7042 | val_trial_acc=0.7812
+[fold 4] Epoch 026/120 | loss=0.3641 | train_acc=0.8365 | val_window_acc=0.7188 | val_trial_acc=0.7812
+[fold 4] Epoch 027/120 | loss=0.3468 | train_acc=0.8391 | val_window_acc=0.7063 | val_trial_acc=0.7917
+[fold 4] Epoch 028/120 | loss=0.3500 | train_acc=0.8411 | val_window_acc=0.7000 | val_trial_acc=0.7604
+[fold 4] Epoch 029/120 | loss=0.3318 | train_acc=0.8391 | val_window_acc=0.7188 | val_trial_acc=0.7917
+[fold 4] Epoch 030/120 | loss=0.3279 | train_acc=0.8453 | val_window_acc=0.7271 | val_trial_acc=0.7812
+[fold 4] Epoch 031/120 | loss=0.3120 | train_acc=0.8635 | val_window_acc=0.7229 | val_trial_acc=0.7812
+[fold 4] Epoch 032/120 | loss=0.3044 | train_acc=0.8609 | val_window_acc=0.7146 | val_trial_acc=0.7708
+[fold 4] Epoch 033/120 | loss=0.2874 | train_acc=0.8682 | val_window_acc=0.7208 | val_trial_acc=0.8125
+[fold 4] Epoch 034/120 | loss=0.2759 | train_acc=0.8651 | val_window_acc=0.6979 | val_trial_acc=0.7708
+[fold 4] Early stopping at epoch 34; best_trial_acc=0.8125
+Saved fold checkpoint: /home/uu202313427/DGCNN/outputs/checkpoints/dgcnn_cv_fold4_de_w10p0_s10p0_subject_minmax.pt
+
+================================================================================
+Fold 5/5
+Train subjects: 48 | Val subjects: 12
+Val subject groups: {'HC': 8, 'DEP': 4}
+[fold 5] Epoch 001/120 | loss=0.7757 | train_acc=0.5641 | val_window_acc=0.7021 | val_trial_acc=0.7708
+[fold 5] Epoch 002/120 | loss=0.6635 | train_acc=0.5948 | val_window_acc=0.7229 | val_trial_acc=0.7604
+[fold 5] Epoch 003/120 | loss=0.6472 | train_acc=0.6172 | val_window_acc=0.7229 | val_trial_acc=0.7812
+[fold 5] Epoch 004/120 | loss=0.6271 | train_acc=0.6359 | val_window_acc=0.7229 | val_trial_acc=0.7812
+[fold 5] Epoch 005/120 | loss=0.6147 | train_acc=0.6734 | val_window_acc=0.7292 | val_trial_acc=0.8125
+[fold 5] Epoch 006/120 | loss=0.5998 | train_acc=0.6599 | val_window_acc=0.7167 | val_trial_acc=0.7917
+[fold 5] Epoch 007/120 | loss=0.5937 | train_acc=0.6839 | val_window_acc=0.7292 | val_trial_acc=0.7917
+[fold 5] Epoch 008/120 | loss=0.5893 | train_acc=0.6776 | val_window_acc=0.7229 | val_trial_acc=0.7812
+[fold 5] Epoch 009/120 | loss=0.5883 | train_acc=0.6609 | val_window_acc=0.7271 | val_trial_acc=0.7500
+[fold 5] Epoch 010/120 | loss=0.5623 | train_acc=0.6953 | val_window_acc=0.7188 | val_trial_acc=0.7812
+[fold 5] Epoch 011/120 | loss=0.5577 | train_acc=0.7083 | val_window_acc=0.7083 | val_trial_acc=0.7708
+[fold 5] Epoch 012/120 | loss=0.5457 | train_acc=0.7130 | val_window_acc=0.7271 | val_trial_acc=0.7812
+[fold 5] Epoch 013/120 | loss=0.5440 | train_acc=0.7125 | val_window_acc=0.7271 | val_trial_acc=0.8125
+[fold 5] Epoch 014/120 | loss=0.5214 | train_acc=0.7307 | val_window_acc=0.7375 | val_trial_acc=0.7812
+[fold 5] Epoch 015/120 | loss=0.5065 | train_acc=0.7479 | val_window_acc=0.7083 | val_trial_acc=0.7708
+[fold 5] Epoch 016/120 | loss=0.5068 | train_acc=0.7396 | val_window_acc=0.7271 | val_trial_acc=0.7812
+[fold 5] Epoch 017/120 | loss=0.4966 | train_acc=0.7448 | val_window_acc=0.7167 | val_trial_acc=0.7604
+[fold 5] Epoch 018/120 | loss=0.4905 | train_acc=0.7490 | val_window_acc=0.7125 | val_trial_acc=0.7500
+[fold 5] Epoch 019/120 | loss=0.4770 | train_acc=0.7656 | val_window_acc=0.7083 | val_trial_acc=0.7396
+[fold 5] Epoch 020/120 | loss=0.4651 | train_acc=0.7604 | val_window_acc=0.7146 | val_trial_acc=0.7396
+[fold 5] Epoch 021/120 | loss=0.4575 | train_acc=0.7839 | val_window_acc=0.7292 | val_trial_acc=0.7500
+[fold 5] Epoch 022/120 | loss=0.4276 | train_acc=0.7776 | val_window_acc=0.7208 | val_trial_acc=0.7604
+[fold 5] Epoch 023/120 | loss=0.4309 | train_acc=0.7818 | val_window_acc=0.7146 | val_trial_acc=0.7500
+[fold 5] Epoch 024/120 | loss=0.4195 | train_acc=0.7901 | val_window_acc=0.7312 | val_trial_acc=0.7500
+[fold 5] Epoch 025/120 | loss=0.4185 | train_acc=0.8000 | val_window_acc=0.7229 | val_trial_acc=0.7500
+[fold 5] Early stopping at epoch 25; best_trial_acc=0.8125
+Saved fold checkpoint: /home/uu202313427/DGCNN/outputs/checkpoints/dgcnn_cv_fold5_de_w10p0_s10p0_subject_minmax.pt
+
+==== CV summary ====
+   window_acc  window_balanced_acc  ...  trial_acc_group_DEP  trial_acc_group_HC
+0    0.675000             0.675000  ...              0.81250            0.812500
+1    0.710417             0.710417  ...              0.65625            0.875000
+2    0.681250             0.681250  ...              0.71875            0.796875
+3    0.725000             0.725000  ...              0.78125            0.828125
+4    0.729167             0.729167  ...              0.71875            0.859375
+
+[5 rows x 11 columns]
+
+Mean metrics:
+window_acc             0.704167
+window_balanced_acc    0.704167
+window_auc             0.771747
+trial_acc              0.802083
+trial_balanced_acc     0.802083
+trial_auc              0.848524
+trial_acc_class_0      0.875000
+trial_acc_class_1      0.729167
+fold                   3.000000
+trial_acc_group_DEP    0.737500
+trial_acc_group_HC     0.834375
+dtype: float64
+Saved metrics:
+  /home/uu202313427/DGCNN/outputs/metrics/cv_metrics_de_w10p0_s10p0_subject_minmax.csv
+  /home/uu202313427/DGCNN/outputs/metrics/cv_metrics_de_w10p0_s10p0_subject_minmax.json
